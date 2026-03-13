@@ -1,0 +1,31 @@
+/* App.css - Global styles for the application */
+
+.app-container {
+  min-height: 100vh;
+}
+
+/* Utility classes */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  color: #c62828;
+  background: #ffebee;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.success {
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
